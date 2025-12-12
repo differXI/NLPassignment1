@@ -1,0 +1,5 @@
+Framework	Time (seconds)
+-------------------------------
+nltk	0.152132
+textblob	0.239437
+spacy	5.935786
